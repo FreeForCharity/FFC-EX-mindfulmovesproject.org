@@ -257,7 +257,7 @@ export const siteConfig: SiteConfig = {
   keywords: ['nonprofit', 'charity', 'donate', 'volunteer', 'Mindful Moves'],
   themeColor: '#ffffff',
   vulnerabilityDisclosurePath: '/vulnerability-disclosure-policy',
-  social: [],
+  social: [{ label: '', href: '' }],
   ein: '',
   phone: { display: '', tel: '' },
   addresses: [],
@@ -289,17 +289,7 @@ export const siteConfig: SiteConfig = {
 
   // Footer-standard fields still awaiting the charity; each renders a visible
   // 'awaiting information' placeholder until it is filled in.
-  pending: [
-    'email',
-    'donationUrl',
-    'volunteerUrl',
-    'ein',
-    'phone',
-    'address',
-    'guidestar',
-    'social',
-    'team',
-  ],
+  pending: ['email', 'donationUrl', 'volunteerUrl', 'ein', 'phone', 'address', 'guidestar', 'team'],
 }
 
 /**
