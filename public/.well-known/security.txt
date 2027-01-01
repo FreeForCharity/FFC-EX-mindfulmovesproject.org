@@ -14,7 +14,7 @@
 
 # Contact: omitted until Mindful Moves publishes a contact email
 # (listed as pending in src/lib/site.config.ts).
-Expires: 2027-01-01T00:00:00.000Z
+Expires: 2027-12-31T00:00:00.000Z
 Preferred-Languages: en
 Canonical: https://freeforcharity.github.io/FFC-EX-mindfulmovesproject.org/.well-known/security.txt
 Canonical: https://freeforcharity.github.io/FFC-EX-mindfulmovesproject.org/security.txt
